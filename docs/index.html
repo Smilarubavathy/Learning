@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Login</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <p class="label">Student portal</p>
+    <h1>Student login</h1>
+    <p>Try the form with the sample credentials below.</p>
+
+    <form id="login-form">
+      <label for="student-id">Student ID</label>
+      <input id="student-id" placeholder="STU101" required>
+
+      <label for="password">Password</label>
+      <input id="password" type="password" required>
+
+      <button id="sign-in" type="submit" disabled>Sign in</button>
+      <p id="result" role="status"></p>
+    </form>
+    <noscript><p>Enable JavaScript to try the form.</p></noscript>
+
+    <aside aria-label="Sample credentials">
+      <strong>Demo credentials</strong>
+      <p>Student ID <code>STU101</code><br>Password <code>learn-git</code></p>
+      <p>This practice form runs in your browser. Use only the sample credentials.</p>
+    </aside>
+  </main>
+</body>
+</html>
